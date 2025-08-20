@@ -1,0 +1,380 @@
+/* Variáveis para controlar a logo do rodapé inferior */
+:root {
+    --footer-logo-left: 50%;       
+    --footer-logo-right: auto;     
+    --footer-logo-top: auto;       
+    --footer-logo-bottom: 10px;    
+    --footer-logo-width: 160px;
+}
+
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Rolagem suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Ajuste do scroll para âncoras */
+section {
+    scroll-margin-top: 80px; /* altura aproximada de header + nav */
+}
+
+/* Corpo da página */
+body {
+    background-color: #334659;
+    color: #333;
+    line-height: 1.6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #334659;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.logo span {
+    color: #f2c203;
+}
+
+/* Navegação */
+nav {
+    background: #334659;
+    padding: 12px 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    flex-grow: 1;
+}
+
+nav a {
+    color: #fffbfb;
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    display: inline-block; 
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #f5f5f5;
+    color: #333;
+    transform: translateY(-3px);
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    background: url('Faixada.jpg') center/cover no-repeat;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.35);
+    z-index: 0;
+}
+
+.hero > * {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    background-color: #334659c5;
+    color: white;
+    padding: 12px 25px;
+    margin: 15px 0;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.4s ease;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: #f2c203a7;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+}
+
+/* Seções */
+.section {
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.section h2 {
+    color: #003366;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+    border-bottom: 2px solid #ffcc00;
+    padding-bottom: 5px;
+}
+
+/* Produtos */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.product-card {
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 3px rgba(0,0,0,0.2);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.product-card:hover,
+.product-card:focus-within {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+}
+
+.product-info {
+    padding: 10px;
+}
+
+.product-info h3 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+/* Serviços */
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #dae0e8d9;
+    border-radius: 5px;
+    transition: background-color 0.4s ease;
+}
+
+.service-item:hover,
+.service-item:focus-within {
+    background-color: #c0c8d0;
+}
+
+.service-item i {
+    width: 32px;
+    text-align: center;
+    color: #0055a5;
+    font-size: 1.5rem;
+}
+
+.service-item div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.service-item h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.service-item p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #2a3b4d;
+    color: #fff;
+    padding: 40px 20px;
+    border-radius: 20px 20px 0 0;
+    margin-top: 30px;
+}
+
+.footer-menu {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.footer-menu a {
+    color: #fff;
+    margin: 0 15px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.4s ease;
+}
+
+.footer-menu a:hover,
+.footer-menu a:focus {
+    color: #f2c203;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    max-width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.footer-info-horizontal {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.footer-info-horizontal a img {
+    height: 30px;
+    vertical-align: middle;
+}
+
+.footer-info-horizontal span img {
+    height: 25px;
+    vertical-align: middle;
+}
+
+/* Linha separadora acima do rodapé */
+.footer-bottom::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 0.9px;
+    background-color: #ccc;
+    margin-bottom: 5px;
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+/* Crédito do desenvolvedor */
+.developer-credit {
+    color: #ffffff;       
+    font-size: 0.9rem;    
+    margin-top: 5px;      
+}
+
+.developer-credit a {
+    color: #ffffff;       
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.developer-credit a:hover,
+.developer-credit a:focus {
+    color: #f2c203;       
+}
+
+/* WhatsApp flutuante */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    width: 60px;
+    height: 60px;
+}
+
+.whatsapp-float img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float img:hover,
+.whatsapp-float img:focus {
+    transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Empilha o email e os ícones, mas mantém os ícones lado a lado */
+    .footer-info-horizontal {
+        display: flex;
+        flex-direction: column; /* email em cima, ícones embaixo */
+        gap: 10px;              /* espaço entre email e os ícones */
+        align-items: center;    /* centraliza horizontalmente */
+    }
+
+    /* Mantém os ícones (WhatsApp e Instagram) lado a lado */
+    .footer-info-horizontal a {
+        display: inline-flex;   /* ícones na mesma linha */
+        gap: 10px;              /* espaço entre os ícones */
+    }
+}
